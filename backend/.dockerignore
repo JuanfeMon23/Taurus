@@ -1,0 +1,15 @@
+.git
+.claude/
+AGENTS.md
+CLAUDE.md
+.env
+.env.*
+.venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.ruff_cache
+**/tests
+Dockerfile*
+.dockerignore
+*.md

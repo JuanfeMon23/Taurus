@@ -1,0 +1,13 @@
+{
+	admin off
+	auto_https off
+}
+
+:4321 {
+	root * /srv
+	encode zstd gzip
+	@volatile path / /index.html /sw.js /manifest.webmanifest /registerSW.js /workbox-*.js
+	header @volatile Cache-Control "no-cache"
+	try_files {path} /index.html
+	file_server
+}
